@@ -8,15 +8,15 @@ Open source, community-maintained catalog of **Air France** and **KLM** fleets w
 
 | Airline | Total | 📶 WiFi | 🛜 High-Speed | % Starlink |
 |---------|-------|---------|---------------|------------|
-| 🇫🇷 Air France | 236 | 229 (97%) | 141 | **60%** |
+| 🇫🇷 Air France | 236 | 229 (97%) | 143 | **61%** |
 | 🇳🇱 KLM | 129 | 106 (82%) | 0 | **0%** |
-| **Combined** | **365** | **335 (92%)** | **141** | **39%** |
+| **Combined** | **365** | **335 (92%)** | **143** | **39%** |
 
 
 > 🛜 **High-Speed** = Starlink satellite internet (50+ Mbps)  
 > 📶 **WiFi** = Any WiFi connectivity (low-speed or high-speed)
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-13*
 
 ---
 
@@ -29,7 +29,7 @@ Open source, community-maintained catalog of **Air France** and **KLM** fleets w
 | A220-300 PASSENGER | 58 | 49/58 (84%) |
 | A350-900 | 44 | 36/44 (82%) |
 | 777-300ER | 43 | 41/43 (95%) |
-| A320 | 30 | 11/30 (37%) |
+| A320 | 30 | 13/30 (43%) |
 | 777-200-200ER | 18 | - |
 | A321 | 12 | - |
 | 787-9 | 10 | - |
@@ -37,7 +37,7 @@ Open source, community-maintained catalog of **Air France** and **KLM** fleets w
 | A320 (SHARKLETS) | 6 | 3/6 (50%) |
 | A318 | 4 | - |
 | A319 | 3 | - |
-| **Total** | **236** | **141/236 (60%)** |
+| **Total** | **236** | **143/236 (61%)** |
 
 ### 🇳🇱 KLM (KL)
 
@@ -71,12 +71,13 @@ Open source, community-maintained catalog of **Air France** and **KLM** fleets w
 | 777-300ER | `J048W048Y273` | 369 | 4 | 4/4 (100%) |
 | 777-300ER | `P004J058W028Y206` | 296 | 7 | 7/7 (100%) |
 | 777-300ER | `P004J060W044Y204` | 312 | 20 | 20/20 (100%) |
-| 787-9 | `J030W021Y228` | 279 | 10 | - |
+| 787-9 | `J030W021Y228` | 279 | 9 | - |
+| 787-9 | `J30W21Y228` | 279 | 1 | - |
 | A220-300 PASSENGER | `Y148` | 148 | 58 | 49/58 (84%) |
 | A318 | `Y131` | 131 | 4 | - |
 | A319 | `C072Y071` | 143 | 2 | - |
 | A319 | `Y142` | 142 | 1 | - |
-| A320 | `C108Y066` | 174 | 23 | 10/23 (43%) |
+| A320 | `C108Y066` | 174 | 23 | 12/23 (52%) |
 | A320 | `Y178` | 178 | 7 | 1/7 (14%) |
 | A320 (SHARKLETS) | `C108Y066` | 174 | 6 | 3/6 (50%) |
 | A321 | `C082Y130` | 212 | 8 | - |
