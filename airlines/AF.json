@@ -6,7 +6,7 @@
     "name": "Air France",
     "country": "FR"
   },
-  "generated_at": "2026-12-13T05:00:36.733Z",
+  "generated_at": "2026-12-20T05:00:36.982Z",
   "aircraft_count": 236,
   "aircraft": [
     {
@@ -45,8 +45,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-02",
-        "last_seen": "2026-12-13",
-        "total_flights": 3501
+        "last_seen": "2026-12-20",
+        "total_flights": 3502
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -105,8 +105,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-31",
-        "last_seen": "2026-12-13",
-        "total_flights": 222
+        "last_seen": "2026-12-20",
+        "total_flights": 223
       },
       "metadata": {
         "created_at": "2026-01-30 15:03:29",
@@ -165,8 +165,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-21",
-        "last_seen": "2026-12-13",
-        "total_flights": 3534
+        "last_seen": "2026-12-20",
+        "total_flights": 3535
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -225,8 +225,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-02-22",
-        "last_seen": "2026-12-13",
-        "total_flights": 40
+        "last_seen": "2026-12-20",
+        "total_flights": 41
       },
       "metadata": {
         "created_at": "2026-02-22T05:00:36.087Z",
@@ -299,8 +299,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-04-05",
-        "last_seen": "2026-12-13",
-        "total_flights": 32
+        "last_seen": "2026-12-20",
+        "total_flights": 33
       },
       "metadata": {
         "created_at": "2026-04-05T04:00:36.506Z",
@@ -359,8 +359,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-04-19",
-        "last_seen": "2026-12-13",
-        "total_flights": 31
+        "last_seen": "2026-12-20",
+        "total_flights": 32
       },
       "metadata": {
         "created_at": "2026-04-19T04:00:36.783Z",
@@ -404,8 +404,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-06-14",
-        "last_seen": "2026-12-06",
-        "total_flights": 22
+        "last_seen": "2026-12-20",
+        "total_flights": 23
       },
       "metadata": {
         "created_at": "2026-06-14T04:00:42.882Z",
@@ -566,8 +566,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-11-01",
-        "last_seen": "2026-12-13",
-        "total_flights": 7
+        "last_seen": "2026-12-20",
+        "total_flights": 8
       },
       "metadata": {
         "created_at": "2026-11-01T05:00:36.576Z",
@@ -626,8 +626,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-11-15",
-        "last_seen": "2026-12-13",
-        "total_flights": 4
+        "last_seen": "2026-12-20",
+        "total_flights": 5
       },
       "metadata": {
         "created_at": "2026-11-15T05:00:36.829Z",
@@ -671,8 +671,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2963
+        "last_seen": "2026-12-20",
+        "total_flights": 2964
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -731,8 +731,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3301
+        "last_seen": "2026-12-20",
+        "total_flights": 3302
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -791,8 +791,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3491
+        "last_seen": "2026-12-20",
+        "total_flights": 3492
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -851,8 +851,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3283
+        "last_seen": "2026-12-20",
+        "total_flights": 3284
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -896,8 +896,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-16",
-        "last_seen": "2026-12-13",
-        "total_flights": 3494
+        "last_seen": "2026-12-20",
+        "total_flights": 3495
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -956,8 +956,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-10-11",
-        "last_seen": "2026-12-13",
-        "total_flights": 4
+        "last_seen": "2026-12-20",
+        "total_flights": 5
       },
       "metadata": {
         "created_at": "2026-10-11T04:00:36.913Z",
@@ -1076,8 +1076,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-07-05",
-        "last_seen": "2026-12-13",
-        "total_flights": 23
+        "last_seen": "2026-12-20",
+        "total_flights": 24
       },
       "metadata": {
         "created_at": "2026-07-05T04:19:16.672Z",
@@ -1166,8 +1166,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1392
+        "last_seen": "2026-12-20",
+        "total_flights": 1393
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -1226,8 +1226,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-11-29",
-        "last_seen": "2026-12-13",
-        "total_flights": 3
+        "last_seen": "2026-12-20",
+        "total_flights": 4
       },
       "metadata": {
         "created_at": "2026-11-29T05:00:36.477Z",
@@ -1271,8 +1271,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3621
+        "last_seen": "2026-12-20",
+        "total_flights": 3622
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -1316,8 +1316,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3027
+        "last_seen": "2026-12-20",
+        "total_flights": 3028
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -1376,8 +1376,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3557
+        "last_seen": "2026-12-20",
+        "total_flights": 3558
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -1436,8 +1436,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1398
+        "last_seen": "2026-12-20",
+        "total_flights": 1399
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
@@ -1496,8 +1496,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 1371
+        "last_seen": "2026-12-20",
+        "total_flights": 1372
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -1556,8 +1556,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2739
+        "last_seen": "2026-12-20",
+        "total_flights": 2740
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:54",
@@ -1616,8 +1616,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2128
+        "last_seen": "2026-12-20",
+        "total_flights": 2129
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -1676,8 +1676,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 3081
+        "last_seen": "2026-12-20",
+        "total_flights": 3082
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -1796,8 +1796,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3726
+        "last_seen": "2026-12-20",
+        "total_flights": 3727
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -1856,8 +1856,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3566
+        "last_seen": "2026-12-20",
+        "total_flights": 3567
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -1916,8 +1916,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3106
+        "last_seen": "2026-12-20",
+        "total_flights": 3107
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -1976,8 +1976,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1698
+        "last_seen": "2026-12-20",
+        "total_flights": 1699
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
@@ -2081,8 +2081,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3252
+        "last_seen": "2026-12-20",
+        "total_flights": 3253
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -2186,8 +2186,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1602
+        "last_seen": "2026-12-20",
+        "total_flights": 1603
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2231,8 +2231,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 2409
+        "last_seen": "2026-12-20",
+        "total_flights": 2410
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:54",
@@ -2276,8 +2276,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 3861
+        "last_seen": "2026-12-20",
+        "total_flights": 3862
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2396,8 +2396,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2827
+        "last_seen": "2026-12-20",
+        "total_flights": 2828
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2501,8 +2501,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3040
+        "last_seen": "2026-12-20",
+        "total_flights": 3041
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2546,8 +2546,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 3263
+        "last_seen": "2026-12-20",
+        "total_flights": 3264
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2591,8 +2591,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-10-11",
-        "total_flights": 3393
+        "last_seen": "2026-12-20",
+        "total_flights": 3394
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2681,8 +2681,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-02-04",
-        "last_seen": "2026-12-13",
-        "total_flights": 69
+        "last_seen": "2026-12-20",
+        "total_flights": 70
       },
       "metadata": {
         "created_at": "2026-02-02 23:05:34",
@@ -2741,8 +2741,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-04-26",
-        "last_seen": "2026-12-13",
-        "total_flights": 29
+        "last_seen": "2026-12-20",
+        "total_flights": 30
       },
       "metadata": {
         "created_at": "2026-04-26T04:00:37.086Z",
@@ -2786,8 +2786,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-28",
-        "last_seen": "2026-12-13",
-        "total_flights": 3409
+        "last_seen": "2026-12-20",
+        "total_flights": 3410
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -2846,8 +2846,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 945
+        "last_seen": "2026-12-20",
+        "total_flights": 946
       },
       "metadata": {
         "created_at": "2026-01-30 15:03:28",
@@ -2891,8 +2891,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-09",
-        "last_seen": "2026-12-06",
-        "total_flights": 2959
+        "last_seen": "2026-12-20",
+        "total_flights": 2960
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -2951,8 +2951,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 46
+        "last_seen": "2026-12-20",
+        "total_flights": 47
       },
       "metadata": {
         "created_at": "2026-01-30 16:29:53",
@@ -3011,8 +3011,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 119
+        "last_seen": "2026-12-20",
+        "total_flights": 120
       },
       "metadata": {
         "created_at": "2026-01-30 16:07:46",
@@ -3131,8 +3131,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3560
+        "last_seen": "2026-12-20",
+        "total_flights": 3561
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -3236,8 +3236,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-05-10",
-        "last_seen": "2026-12-13",
-        "total_flights": 19
+        "last_seen": "2026-12-20",
+        "total_flights": 20
       },
       "metadata": {
         "created_at": "2026-05-10T04:00:36.625Z",
@@ -3296,8 +3296,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 670
+        "last_seen": "2026-12-20",
+        "total_flights": 671
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -3341,8 +3341,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-25",
-        "last_seen": "2026-12-13",
-        "total_flights": 3889
+        "last_seen": "2026-12-20",
+        "total_flights": 3890
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -3431,8 +3431,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3053
+        "last_seen": "2026-12-20",
+        "total_flights": 3054
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -3604,21 +3604,36 @@
         "freight_configuration": null
       },
       "connectivity": {
-        "wifi": "low-speed",
-        "wifi_provider": null,
+        "wifi": "high-speed",
+        "wifi_provider": "Starlink",
         "satellite": true
       },
       "status": "active",
       "tracking": {
         "first_seen": "2026-03-01",
-        "last_seen": "2026-12-06",
-        "total_flights": 37
+        "last_seen": "2026-12-20",
+        "total_flights": 38
       },
       "metadata": {
         "created_at": "2026-03-01T05:00:36.097Z",
-        "updated_at": "2026-03-01T05:00:36.097Z"
+        "updated_at": "2026-12-20T05:00:36.980Z"
       },
-      "history": []
+      "history": [
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi",
+          "old_value": "low-speed",
+          "new_value": "high-speed",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi_provider",
+          "old_value": null,
+          "new_value": "Starlink",
+          "source": "airline_api"
+        }
+      ]
     },
     {
       "registration": "FGKXG",
@@ -3656,8 +3671,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3232
+        "last_seen": "2026-12-20",
+        "total_flights": 3233
       },
       "metadata": {
         "created_at": "2026-01-30 14:32:28",
@@ -3836,8 +3851,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-30",
-        "last_seen": "2026-12-13",
-        "total_flights": 2245
+        "last_seen": "2026-12-20",
+        "total_flights": 2246
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -3889,21 +3904,36 @@
         "freight_configuration": "PP003LL004"
       },
       "connectivity": {
-        "wifi": "low-speed",
-        "wifi_provider": null,
+        "wifi": "high-speed",
+        "wifi_provider": "Starlink",
         "satellite": true
       },
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-15",
-        "total_flights": 3079
+        "last_seen": "2026-12-20",
+        "total_flights": 3080
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
-        "updated_at": "2026-02-04 21:03:58"
+        "updated_at": "2026-12-20T05:00:36.980Z"
       },
-      "history": []
+      "history": [
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi",
+          "old_value": "low-speed",
+          "new_value": "high-speed",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi_provider",
+          "old_value": null,
+          "new_value": "Starlink",
+          "source": "airline_api"
+        }
+      ]
     },
     {
       "registration": "FGKXN",
@@ -3941,8 +3971,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 672
+        "last_seen": "2026-12-20",
+        "total_flights": 673
       },
       "metadata": {
         "created_at": "2026-01-30 16:07:47",
@@ -4069,21 +4099,36 @@
         "freight_configuration": "PP003LL004"
       },
       "connectivity": {
-        "wifi": "low-speed",
-        "wifi_provider": null,
+        "wifi": "high-speed",
+        "wifi_provider": "Starlink",
         "satellite": true
       },
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 3410
+        "last_seen": "2026-12-20",
+        "total_flights": 3411
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
-        "updated_at": "2026-02-04 21:04:48"
+        "updated_at": "2026-12-20T05:00:36.980Z"
       },
-      "history": []
+      "history": [
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi",
+          "old_value": "low-speed",
+          "new_value": "high-speed",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi_provider",
+          "old_value": null,
+          "new_value": "Starlink",
+          "source": "airline_api"
+        }
+      ]
     },
     {
       "registration": "FGKXR",
@@ -4121,8 +4166,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2865
+        "last_seen": "2026-12-20",
+        "total_flights": 2866
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
@@ -4181,8 +4226,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 3699
+        "last_seen": "2026-12-20",
+        "total_flights": 3700
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -4241,8 +4286,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2525
+        "last_seen": "2026-12-20",
+        "total_flights": 2526
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -4286,8 +4331,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 108
+        "last_seen": "2026-12-20",
+        "total_flights": 109
       },
       "metadata": {
         "created_at": "2026-01-30 16:07:45",
@@ -4339,8 +4384,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-22",
-        "total_flights": 1362
+        "last_seen": "2026-12-20",
+        "total_flights": 1363
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -4466,8 +4511,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2001
+        "last_seen": "2026-12-20",
+        "total_flights": 2002
       },
       "metadata": {
         "created_at": "2026-01-30 15:04:33",
@@ -4526,8 +4571,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2138
+        "last_seen": "2026-12-20",
+        "total_flights": 2139
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -4571,8 +4616,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3810
+        "last_seen": "2026-12-20",
+        "total_flights": 3811
       },
       "metadata": {
         "created_at": "2026-01-30 14:32:28",
@@ -4616,8 +4661,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 150
+        "last_seen": "2026-12-20",
+        "total_flights": 151
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -4706,8 +4751,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 4330
+        "last_seen": "2026-12-20",
+        "total_flights": 4331
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -4751,8 +4796,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 4278
+        "last_seen": "2026-12-20",
+        "total_flights": 4279
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -4811,8 +4856,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2777
+        "last_seen": "2026-12-20",
+        "total_flights": 2778
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -4856,8 +4901,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3470
+        "last_seen": "2026-12-20",
+        "total_flights": 3471
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -4990,8 +5035,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-15",
-        "total_flights": 2983
+        "last_seen": "2026-12-20",
+        "total_flights": 2984
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -5035,8 +5080,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2835
+        "last_seen": "2026-12-20",
+        "total_flights": 2836
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -5095,8 +5140,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3036
+        "last_seen": "2026-12-20",
+        "total_flights": 3037
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -5335,8 +5380,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3831
+        "last_seen": "2026-12-20",
+        "total_flights": 3832
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -5560,8 +5605,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1873
+        "last_seen": "2026-12-20",
+        "total_flights": 1874
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -5605,8 +5650,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2644
+        "last_seen": "2026-12-20",
+        "total_flights": 2645
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -5650,8 +5695,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3390
+        "last_seen": "2026-12-20",
+        "total_flights": 3391
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -5695,8 +5740,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 3037
+        "last_seen": "2026-12-20",
+        "total_flights": 3038
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
@@ -5755,8 +5800,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2740
+        "last_seen": "2026-12-20",
+        "total_flights": 2741
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -5815,8 +5860,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-09",
-        "last_seen": "2026-12-13",
-        "total_flights": 3023
+        "last_seen": "2026-12-20",
+        "total_flights": 3024
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -5875,8 +5920,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2473
+        "last_seen": "2026-12-20",
+        "total_flights": 2474
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -5920,8 +5965,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 374
+        "last_seen": "2026-12-20",
+        "total_flights": 375
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:59",
@@ -5965,8 +6010,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 2969
+        "last_seen": "2026-12-20",
+        "total_flights": 2970
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -6100,8 +6145,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 46
+        "last_seen": "2026-12-20",
+        "total_flights": 47
       },
       "metadata": {
         "created_at": "2026-01-30 16:30:58",
@@ -6145,8 +6190,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 946
+        "last_seen": "2026-12-20",
+        "total_flights": 947
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -6370,8 +6415,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 53
+        "last_seen": "2026-12-20",
+        "total_flights": 54
       },
       "metadata": {
         "created_at": "2026-01-30 16:16:28",
@@ -6430,8 +6475,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 999
+        "last_seen": "2026-12-20",
+        "total_flights": 1000
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -6490,8 +6535,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-02-05",
-        "last_seen": "2026-12-13",
-        "total_flights": 60
+        "last_seen": "2026-12-20",
+        "total_flights": 61
       },
       "metadata": {
         "created_at": "2026-02-04 00:03:05",
@@ -6564,8 +6609,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 680
+        "last_seen": "2026-12-20",
+        "total_flights": 681
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -6638,8 +6683,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 690
+        "last_seen": "2026-12-20",
+        "total_flights": 691
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -6712,8 +6757,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1270
+        "last_seen": "2026-12-20",
+        "total_flights": 1271
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -6786,8 +6831,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 958
+        "last_seen": "2026-12-20",
+        "total_flights": 959
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
@@ -6831,8 +6876,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 904
+        "last_seen": "2026-12-20",
+        "total_flights": 905
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -6876,8 +6921,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-08-30",
-        "total_flights": 1126
+        "last_seen": "2026-12-20",
+        "total_flights": 1127
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:22",
@@ -6936,8 +6981,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 90
+        "last_seen": "2026-12-20",
+        "total_flights": 91
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -6996,8 +7041,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 831
+        "last_seen": "2026-12-20",
+        "total_flights": 832
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:58",
@@ -7017,38 +7062,67 @@
         "full_name": "AIRBUS A350-900"
       },
       "operator": {
-        "sub_fleet_code": "AB",
+        "sub_fleet_code": "FE",
         "cabin_crew_employer": "AF",
         "cockpit_crew_employer": "AF"
       },
       "cabin": {
-        "physical_configuration": "J034W024Y266",
+        "physical_configuration": "J034W024Y267",
         "saleable_configuration": null,
-        "total_seats": 324,
+        "total_seats": 325,
         "classes": {
           "first": 0,
           "business": 34,
           "premium_economy": 24,
-          "economy": 266
+          "economy": 267
         },
         "freight_configuration": "PP008LL012"
       },
       "connectivity": {
-        "wifi": "low-speed",
-        "wifi_provider": null,
+        "wifi": "high-speed",
+        "wifi_provider": "Starlink",
         "satellite": true
       },
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-08",
-        "total_flights": 1069
+        "last_seen": "2026-12-20",
+        "total_flights": 1070
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:16",
-        "updated_at": "2026-02-04 21:03:42"
+        "updated_at": "2026-12-20T05:00:36.979Z"
       },
-      "history": []
+      "history": [
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi",
+          "old_value": "low-speed",
+          "new_value": "high-speed",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi_provider",
+          "old_value": null,
+          "new_value": "Starlink",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "cabin.physical_configuration",
+          "old_value": "J034W024Y266",
+          "new_value": "J034W024Y267",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "operator.sub_fleet_code",
+          "old_value": "AB",
+          "new_value": "FE",
+          "source": "airline_api"
+        }
+      ]
     },
     {
       "registration": "FHTYM",
@@ -7086,8 +7160,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1035
+        "last_seen": "2026-12-20",
+        "total_flights": 1036
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:59",
@@ -7146,8 +7220,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1040
+        "last_seen": "2026-12-20",
+        "total_flights": 1041
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:59",
@@ -7220,8 +7294,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 737
+        "last_seen": "2026-12-20",
+        "total_flights": 738
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:21",
@@ -7294,8 +7368,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 743
+        "last_seen": "2026-12-20",
+        "total_flights": 744
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -7368,8 +7442,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 644
+        "last_seen": "2026-12-20",
+        "total_flights": 645
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:57",
@@ -7428,8 +7502,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 858
+        "last_seen": "2026-12-20",
+        "total_flights": 859
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -7548,8 +7622,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 891
+        "last_seen": "2026-12-20",
+        "total_flights": 892
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:56",
@@ -7622,8 +7696,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 872
+        "last_seen": "2026-12-20",
+        "total_flights": 873
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -7682,8 +7756,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1255
+        "last_seen": "2026-12-20",
+        "total_flights": 1256
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -7816,8 +7890,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1114
+        "last_seen": "2026-12-20",
+        "total_flights": 1115
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -7876,8 +7950,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 691
+        "last_seen": "2026-12-20",
+        "total_flights": 692
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:33",
@@ -7912,38 +7986,67 @@
         "full_name": "AIRBUS A350-900"
       },
       "operator": {
-        "sub_fleet_code": "BB",
+        "sub_fleet_code": "CE",
         "cabin_crew_employer": "AF",
         "cockpit_crew_employer": "AF"
       },
       "cabin": {
-        "physical_configuration": "J048W032Y212",
+        "physical_configuration": "J048W032Y210",
         "saleable_configuration": null,
-        "total_seats": 292,
+        "total_seats": 290,
         "classes": {
           "first": 0,
           "business": 48,
           "premium_economy": 32,
-          "economy": 212
+          "economy": 210
         },
         "freight_configuration": "PP008LL012"
       },
       "connectivity": {
-        "wifi": "low-speed",
-        "wifi_provider": null,
+        "wifi": "high-speed",
+        "wifi_provider": "Starlink",
         "satellite": true
       },
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-01",
-        "total_flights": 1165
+        "last_seen": "2026-12-20",
+        "total_flights": 1166
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
-        "updated_at": "2026-02-04 21:05:07"
+        "updated_at": "2026-12-20T05:00:36.979Z"
       },
-      "history": []
+      "history": [
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi",
+          "old_value": "low-speed",
+          "new_value": "high-speed",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi_provider",
+          "old_value": null,
+          "new_value": "Starlink",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "cabin.physical_configuration",
+          "old_value": "J048W032Y212",
+          "new_value": "J048W032Y210",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "operator.sub_fleet_code",
+          "old_value": "BB",
+          "new_value": "CE",
+          "source": "airline_api"
+        }
+      ]
     },
     {
       "registration": "FHUVG",
@@ -7981,8 +8084,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 951
+        "last_seen": "2026-12-20",
+        "total_flights": 952
       },
       "metadata": {
         "created_at": "2026-01-30 14:32:06",
@@ -8026,8 +8129,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1119
+        "last_seen": "2026-12-20",
+        "total_flights": 1120
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8071,8 +8174,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-19",
-        "last_seen": "2026-12-13",
-        "total_flights": 972
+        "last_seen": "2026-12-20",
+        "total_flights": 973
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8116,8 +8219,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 924
+        "last_seen": "2026-12-20",
+        "total_flights": 925
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:49",
@@ -8161,8 +8264,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1189
+        "last_seen": "2026-12-20",
+        "total_flights": 1190
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:49",
@@ -8206,8 +8309,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1326
+        "last_seen": "2026-12-20",
+        "total_flights": 1327
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -8251,8 +8354,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1003
+        "last_seen": "2026-12-20",
+        "total_flights": 1004
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8296,8 +8399,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1090
+        "last_seen": "2026-12-20",
+        "total_flights": 1091
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:59",
@@ -8370,8 +8473,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-19",
-        "last_seen": "2026-12-13",
-        "total_flights": 1315
+        "last_seen": "2026-12-20",
+        "total_flights": 1316
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8444,8 +8547,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1065
+        "last_seen": "2026-12-20",
+        "total_flights": 1066
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8489,8 +8592,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1104
+        "last_seen": "2026-12-20",
+        "total_flights": 1105
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:58",
@@ -8534,8 +8637,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1136
+        "last_seen": "2026-12-20",
+        "total_flights": 1137
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8579,8 +8682,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 952
+        "last_seen": "2026-12-20",
+        "total_flights": 953
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8624,8 +8727,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1015
+        "last_seen": "2026-12-20",
+        "total_flights": 1016
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8669,8 +8772,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-09",
-        "last_seen": "2026-12-13",
-        "total_flights": 792
+        "last_seen": "2026-12-20",
+        "total_flights": 793
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:55",
@@ -8714,8 +8817,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-07-05",
-        "last_seen": "2026-12-13",
-        "total_flights": 20
+        "last_seen": "2026-12-20",
+        "total_flights": 21
       },
       "metadata": {
         "created_at": "2026-07-05T04:19:16.674Z",
@@ -8759,8 +8862,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-07-19",
-        "last_seen": "2026-12-13",
-        "total_flights": 20
+        "last_seen": "2026-12-20",
+        "total_flights": 21
       },
       "metadata": {
         "created_at": "2026-07-19T04:00:42.454Z",
@@ -8797,21 +8900,36 @@
         "freight_configuration": null
       },
       "connectivity": {
-        "wifi": "none",
-        "wifi_provider": null,
-        "satellite": false
+        "wifi": "high-speed",
+        "wifi_provider": "Starlink",
+        "satellite": true
       },
       "status": "active",
       "tracking": {
         "first_seen": "2026-11-29",
-        "last_seen": "2026-12-13",
-        "total_flights": 3
+        "last_seen": "2026-12-20",
+        "total_flights": 4
       },
       "metadata": {
         "created_at": "2026-11-29T05:00:36.478Z",
-        "updated_at": "2026-11-29T05:00:36.478Z"
+        "updated_at": "2026-12-20T05:00:36.980Z"
       },
-      "history": []
+      "history": [
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi",
+          "old_value": "none",
+          "new_value": "high-speed",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "connectivity.wifi_provider",
+          "old_value": null,
+          "new_value": "Starlink",
+          "source": "airline_api"
+        }
+      ]
     },
     {
       "registration": "FGSPA",
@@ -8849,8 +8967,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-29",
-        "last_seen": "2026-12-06",
-        "total_flights": 1176
+        "last_seen": "2026-12-20",
+        "total_flights": 1177
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -8894,8 +9012,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 278
+        "last_seen": "2026-12-20",
+        "total_flights": 279
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:54",
@@ -8984,8 +9102,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 996
+        "last_seen": "2026-12-20",
+        "total_flights": 997
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9044,8 +9162,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 87
+        "last_seen": "2026-12-20",
+        "total_flights": 88
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:15",
@@ -9089,8 +9207,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 898
+        "last_seen": "2026-12-20",
+        "total_flights": 899
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -9179,8 +9297,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 1078
+        "last_seen": "2026-12-20",
+        "total_flights": 1079
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:09",
@@ -9224,8 +9342,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1088
+        "last_seen": "2026-12-20",
+        "total_flights": 1089
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9269,8 +9387,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 702
+        "last_seen": "2026-12-20",
+        "total_flights": 703
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -9314,8 +9432,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-29",
-        "total_flights": 1276
+        "last_seen": "2026-12-20",
+        "total_flights": 1277
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:28",
@@ -9359,8 +9477,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 998
+        "last_seen": "2026-12-20",
+        "total_flights": 999
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9419,8 +9537,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 966
+        "last_seen": "2026-12-20",
+        "total_flights": 967
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:49",
@@ -9554,8 +9672,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1220
+        "last_seen": "2026-12-20",
+        "total_flights": 1221
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9599,8 +9717,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1255
+        "last_seen": "2026-12-20",
+        "total_flights": 1256
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9644,8 +9762,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1126
+        "last_seen": "2026-12-20",
+        "total_flights": 1127
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:52",
@@ -9689,8 +9807,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1188
+        "last_seen": "2026-12-20",
+        "total_flights": 1189
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9734,8 +9852,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1056
+        "last_seen": "2026-12-20",
+        "total_flights": 1057
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9854,8 +9972,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1337
+        "last_seen": "2026-12-20",
+        "total_flights": 1338
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -9914,8 +10032,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 868
+        "last_seen": "2026-12-20",
+        "total_flights": 869
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:49",
@@ -9988,8 +10106,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-25",
-        "last_seen": "2026-12-13",
-        "total_flights": 1307
+        "last_seen": "2026-12-20",
+        "total_flights": 1308
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10108,8 +10226,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1106
+        "last_seen": "2026-12-20",
+        "total_flights": 1107
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10168,8 +10286,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1265
+        "last_seen": "2026-12-20",
+        "total_flights": 1266
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10228,8 +10346,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2026-01-02",
-        "last_seen": "2026-12-13",
-        "total_flights": 1219
+        "last_seen": "2026-12-20",
+        "total_flights": 1220
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:57",
@@ -10288,8 +10406,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 797
+        "last_seen": "2026-12-20",
+        "total_flights": 798
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10333,8 +10451,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 36
+        "last_seen": "2026-12-20",
+        "total_flights": 37
       },
       "metadata": {
         "created_at": "2026-01-30 16:31:06",
@@ -10407,8 +10525,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 826
+        "last_seen": "2026-12-20",
+        "total_flights": 827
       },
       "metadata": {
         "created_at": "2026-01-30 14:31:09",
@@ -10481,8 +10599,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1122
+        "last_seen": "2026-12-20",
+        "total_flights": 1123
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10541,8 +10659,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1218
+        "last_seen": "2026-12-20",
+        "total_flights": 1219
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:58",
@@ -10601,8 +10719,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 926
+        "last_seen": "2026-12-20",
+        "total_flights": 927
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:54",
@@ -10661,8 +10779,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 1065
+        "last_seen": "2026-12-20",
+        "total_flights": 1066
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -10721,8 +10839,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1073
+        "last_seen": "2026-12-20",
+        "total_flights": 1074
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -10781,8 +10899,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 982
+        "last_seen": "2026-12-20",
+        "total_flights": 983
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10826,8 +10944,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1014
+        "last_seen": "2026-12-20",
+        "total_flights": 1015
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -10960,8 +11078,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1132
+        "last_seen": "2026-12-20",
+        "total_flights": 1133
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -11034,8 +11152,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 50
+        "last_seen": "2026-12-20",
+        "total_flights": 51
       },
       "metadata": {
         "created_at": "2026-01-30 16:16:59",
@@ -11108,8 +11226,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 718
+        "last_seen": "2026-12-20",
+        "total_flights": 719
       },
       "metadata": {
         "created_at": "2026-01-30 15:03:37",
@@ -11182,8 +11300,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 135
+        "last_seen": "2026-12-20",
+        "total_flights": 136
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -11256,8 +11374,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1070
+        "last_seen": "2026-12-20",
+        "total_flights": 1071
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -11325,11 +11443,11 @@
         "cockpit_crew_employer": "AF"
       },
       "cabin": {
-        "physical_configuration": "P004J060W044Y204",
+        "physical_configuration": "P4J60W44Y204",
         "saleable_configuration": null,
-        "total_seats": 312,
+        "total_seats": 308,
         "classes": {
-          "first": 4,
+          "first": 0,
           "business": 60,
           "premium_economy": 44,
           "economy": 204
@@ -11344,12 +11462,12 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 793
+        "last_seen": "2026-12-20",
+        "total_flights": 794
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
-        "updated_at": "2026-05-24T04:00:37.682Z"
+        "updated_at": "2026-12-20T05:00:36.980Z"
       },
       "history": [
         {
@@ -11364,6 +11482,13 @@
           "property": "connectivity.wifi_provider",
           "old_value": null,
           "new_value": "Starlink",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "cabin.physical_configuration",
+          "old_value": "P004J060W044Y204",
+          "new_value": "P4J60W44Y204",
           "source": "airline_api"
         }
       ]
@@ -11464,8 +11589,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 888
+        "last_seen": "2026-12-20",
+        "total_flights": 889
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -11524,8 +11649,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1160
+        "last_seen": "2026-12-20",
+        "total_flights": 1161
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -11584,8 +11709,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 47
+        "last_seen": "2026-12-20",
+        "total_flights": 48
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -11718,8 +11843,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 995
+        "last_seen": "2026-12-20",
+        "total_flights": 996
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -11778,8 +11903,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 840
+        "last_seen": "2026-12-20",
+        "total_flights": 841
       },
       "metadata": {
         "created_at": "2026-01-30 14:32:32",
@@ -11838,8 +11963,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1017
+        "last_seen": "2026-12-20",
+        "total_flights": 1018
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -11883,8 +12008,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 840
+        "last_seen": "2026-12-20",
+        "total_flights": 841
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -11943,8 +12068,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 331
+        "last_seen": "2026-12-20",
+        "total_flights": 332
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:53",
@@ -12063,8 +12188,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 730
+        "last_seen": "2026-12-20",
+        "total_flights": 731
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:49",
@@ -12123,8 +12248,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-29",
-        "total_flights": 81
+        "last_seen": "2026-12-20",
+        "total_flights": 82
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:59",
@@ -12197,8 +12322,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1001
+        "last_seen": "2026-12-20",
+        "total_flights": 1002
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -12271,8 +12396,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 612
+        "last_seen": "2026-12-20",
+        "total_flights": 613
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -12345,8 +12470,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 89
+        "last_seen": "2026-12-20",
+        "total_flights": 90
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -12405,8 +12530,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 858
+        "last_seen": "2026-12-20",
+        "total_flights": 859
       },
       "metadata": {
         "created_at": "2026-01-30 15:03:33",
@@ -12450,8 +12575,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-11-29",
-        "total_flights": 56
+        "last_seen": "2026-12-20",
+        "total_flights": 57
       },
       "metadata": {
         "created_at": "2026-01-30 16:16:43",
@@ -12476,7 +12601,7 @@
         "cockpit_crew_employer": "AF"
       },
       "cabin": {
-        "physical_configuration": "J30W21Y228",
+        "physical_configuration": "J030W021Y228",
         "saleable_configuration": null,
         "total_seats": 279,
         "classes": {
@@ -12495,12 +12620,12 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1074
+        "last_seen": "2026-12-20",
+        "total_flights": 1075
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
-        "updated_at": "2026-12-13T05:00:36.731Z"
+        "updated_at": "2026-12-20T05:00:36.980Z"
       },
       "history": [
         {
@@ -12508,6 +12633,13 @@
           "property": "cabin.physical_configuration",
           "old_value": "J030W021Y228",
           "new_value": "J30W21Y228",
+          "source": "airline_api"
+        },
+        {
+          "timestamp": "2026-12-20",
+          "property": "cabin.physical_configuration",
+          "old_value": "J30W21Y228",
+          "new_value": "J030W021Y228",
           "source": "airline_api"
         }
       ]
@@ -12608,8 +12740,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-27",
-        "last_seen": "2026-12-13",
-        "total_flights": 1163
+        "last_seen": "2026-12-20",
+        "total_flights": 1164
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:51",
@@ -12653,8 +12785,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1248
+        "last_seen": "2026-12-20",
+        "total_flights": 1249
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -12698,8 +12830,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 1057
+        "last_seen": "2026-12-20",
+        "total_flights": 1058
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -12743,8 +12875,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 934
+        "last_seen": "2026-12-20",
+        "total_flights": 935
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:50",
@@ -12788,8 +12920,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-06",
-        "total_flights": 978
+        "last_seen": "2026-12-20",
+        "total_flights": 979
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:56",
@@ -12833,8 +12965,8 @@
       "status": "active",
       "tracking": {
         "first_seen": "2025-12-20",
-        "last_seen": "2026-12-13",
-        "total_flights": 994
+        "last_seen": "2026-12-20",
+        "total_flights": 995
       },
       "metadata": {
         "created_at": "2026-01-30 14:30:54",
